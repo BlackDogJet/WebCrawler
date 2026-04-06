@@ -1,0 +1,33 @@
+{
+  "name": "webcrawler",
+  "version": "1.0.0",
+  "description": "SEO link analyzer and web crawler",
+  "keywords": [],
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx ./src/index.ts",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlackDogJet/WebCrawler.git"
+  },
+  "author": "BlackDogJet",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BlackDogJet/WebCrawler/issues"
+  },
+  "homepage": "https://github.com/BlackDogJet/WebCrawler#readme",
+  "devDependencies": {
+    "@types/jsdom": "^28.0.1",
+    "@types/node": "^25.5.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  },
+  "dependencies": {
+    "jsdom": "^29.0.1",
+    "p-limit": "^7.3.0"
+  }
+}

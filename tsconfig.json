@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "strict": true,
+    "moduleResolution": "Bundler"
+  },
+  "include": ["./src/**/*.ts"],
+  "exclude": ["node_modules"]
+}
